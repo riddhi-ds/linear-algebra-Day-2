@@ -75,9 +75,9 @@ linear-algebra-numpy-foundations/
 ├── notebooks/
 │   └── Linear_Algebra_Day2_Linear_Operations_and_Plotting.ipynb
 │
-├── images/
+├── README.md
 │
-└── README.md
+└── images/
 ```
 
 ---
